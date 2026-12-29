@@ -77,4 +77,11 @@ Click a picture to try it in your browser.
       <br>Drag the shape to turn it around.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://heidi-bo7.github.io/small-lessons/angle-from-chord.html"><img src="images/angle-from-chord.png" alt="Circle with angle theta at the edge and 2 theta at the centre, both from chord AB" width="100%"></a>
+      <br><b>Angle from a Chord</b>
+      <br>A short video on why the angle at the centre is double the angle at the circle.
+    </td>
+  </tr>
 </table>
